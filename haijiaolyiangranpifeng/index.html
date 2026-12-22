@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角绿意盎然披风少年_少年披风品牌_自然风格披风</title>
+<meta name="description" content="海角绿意盎然披风少年品牌官网，专注自然风披风设计，适合海角旅拍与户外漫游，轻盈透气面料，多款色彩可选。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2e7d5b;
+  --brand-dark:#1f5a41;
+  --brand-light:#cde6d8;
+  --accent:#e8a13a;
+  --ink:#20302a;
+  --muted:#5c6b63;
+  --bg:#f5f9f6;
+  --card:#ffffff;
+  --line:#dbe7e0;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(31,90,65,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.2vw,3rem)}
+h2{font-size:clamp(1.45rem,2.6vw,2.1rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,249,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;letter-spacing:.04em;font-size:1.05rem;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:none;
+  background:linear-gradient(140deg,var(--brand),#67b78a);
+  display:grid;place-items:center;color:#fff;font-size:.8rem;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;gap:1.15rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.nav a{color:var(--ink);font-size:.93rem;padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav a:hover,.nav a:focus-visible{color:var(--brand-dark);border-color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(105deg,rgba(20,58,42,.9) 8%,rgba(31,90,65,.55) 60%,rgba(46,125,91,.15) 100%),
+    url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3rem,9vw,6.5rem) 0;max-width:720px}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.1em;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.05rem;color:#eaf5ee;max-width:56ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;text-align:center;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);font-weight:700}
+.btn-primary:hover{background:var(--accent);color:#3a2508;text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.15);text-decoration:none}
+
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;background:var(--card);border-bottom:1px solid var(--line)}
+.stat{padding:1.3rem .6rem;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:clamp(1.2rem,3vw,1.7rem);color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:64ch;margin-bottom:1.8rem}
+.sec-head .tag{color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.14em}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 32px rgba(31,90,65,.16)}
+.card h3{color:var(--brand-dark)}
+.card p{font-size:.93rem;color:var(--muted);margin-bottom:0}
+
+/* split image block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none;margin:1rem 0 0}
+.chips li{background:var(--brand-light);color:var(--brand-dark);border-radius:999px;padding:.3rem .9rem;font-size:.85rem}
+
+/* filter gallery */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);color:var(--muted);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.item:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(31,90,65,.18)}
+.item img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.item-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.item-body h3{font-size:1.02rem;margin:0}
+.item-body p{font-size:.88rem;color:var(--muted);margin:0}
+.item-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;font-size:.82rem;color:var(--muted)}
+.like{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.28rem .75rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;transition:.2s;
+}
+.like:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like[aria-pressed="true"]{background:#fdecec;border-color:#e88b8b;color:#c14545}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.83rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+  background:var(--brand);border:2px solid var(--bg);
+}
+.timeline time{font-size:.82rem;color:var(--brand);font-weight:700;letter-spacing:.05em}
+.timeline h3{margin:.15rem 0 .25rem;font-size:1rem}
+.timeline p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.25rem;flex:none}
+.faq-q[aria-expanded="true"]::after{content:"−"}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;font-size:.92rem;color:var(--muted)}
+.faq-a.open{max-height:420px;padding-bottom:1.1rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),#2e7d5b);
+  color:#eaf5ee;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);text-align:center;
+}
+.band h2{color:#fff}
+.band p{max-width:60ch;margin-inline:auto;color:#d9ece2}
+.share-row{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:1.3rem}
+.share-btn{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff;
+  border-radius:999px;padding:.5rem 1.1rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.share-btn:hover{background:#fff;color:var(--brand-dark)}
+
+/* footer */
+.site-footer{background:#1b3b2d;color:#c6dbd0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#c6dbd0;font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#9ab8a8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.75rem 1.4rem;border-radius:999px;font-size:.9rem;
+  z-index:80;transition:transform .3s ease;box-shadow:0 10px 24px rgba(0,0,0,.25);max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;z-index:70;
+  opacity:0;pointer-events:none;transition:.25s;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .items{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    flex-direction:column;gap:0;padding:.5rem 1.2rem 1rem;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+  .site-header{position:sticky}
+  .header-bar{position:relative}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line)}
+  .g3,.g2,.items{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">角</span>
+      海角绿意盎然披风少年
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="siteNav">
+        <li><a href="#brand">品牌故事</a></li>
+        <li><a href="#series">披风系列</a></li>
+        <li><a href="#craft">工艺面料</a></li>
+        <li><a href="#journal">出行手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">自然风披风 · 海角旅拍装备</span>
+      <h1 id="heroTitle">海角绿意盎然披风少年</h1>
+      <p class="lead">一件披风，替你挡住海角的风，也留住整片绿意的轻盈。我们以海风、草坡与潮汐为灵感，为行走在海角线上的少年，做出可随时迎风展开的户外披风。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#series">查看披风系列</a>
+        <a class="btn btn-ghost" href="#brand">了解品牌故事</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats" role="list" aria-label="品牌数据">
+    <div class="stat" role="listitem"><b>18</b><span>沿海取景路线</span></div>
+    <div class="stat" role="listitem"><b>42</b><span>色号与面料组合</span></div>
+    <div class="stat" role="listitem"><b>360g</b><span>单件均重</span></div>
+    <div class="stat" role="listitem"><b>12000+</b><span>位少年穿着记录</span></div>
+  </div>
+
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">BRAND STORY</span>
+        <h2 id="brandTitle">从海角的一阵风开始</h2>
+      </div>
+      <div class="split">
+        <div>
+          <p>海角绿意盎然披风少年诞生于一条不算长的海岸线。每年春夏，草坡长到齐腰，海风从礁石之间穿过，吹动衣角的声音像无数细小的帆。我们想做的，不是另一件厚重的外套，而是一件能够在风里自然展开、在阳光下透出层次、在行走中不添负担的披风。</p>
+          <p>品牌的落脚点是“少年”。少年意味着还在路上的身体：跑得快，坐得低，喜欢爬到坡顶看海，也会在午后躺平听风。因此我们把重量压到 360 克，把肩线放宽，把领口做成能立起也能塌下的形态，让披风在站立与蹲坐之间都能保持好看的轮廓。</p>
+          <p>色彩是这段故事的另一种语言。绿意不是单一的绿，而是苔绿、海松绿、雾绿与浅草的过渡；暖色则取自潮湿的沙地与傍晚的云。我们把它们放在同一件披风的正反两面，让穿者转身时多一个层次。</p>
+          <ul class="chips">
+            <li>海风剪裁</li>
+            <li>可拆立领</li>
+            <li>双面异色</li>
+            <li>快干内衬</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=60" alt="海角草坡上展开绿意披风的少年背影">
+      </div>
+    </div>
+  </section>
+
+  <section id="series" aria-labelledby="seriesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CAPE SERIES</span>
+        <h2 id="seriesTitle">披风系列与场景搭配</h2>
+        <p>按使用场景筛选，找到适合你这次海角之行的绿意披风。</p>
+      </div>
+      <div class="filters" role="group" aria-label="场景筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="sea" aria-pressed="false">海边</button>
+        <button class="filter-btn" data-filter="hill" aria-pressed="false">草坡</button>
+        <button class="filter-btn" data-filter="city" aria-pressed="false">城市</button>
+      </div>
+      <div class="items" id="itemList">
+        <article class="item" data-cat="sea">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=60" alt="海边礁石上浅苔绿披风随海风展开">
+          <div class="item-body">
+            <h3>潮汐轻望披风</h3>
+            <p>正面浅苔绿、反面雾绿，轻薄棉麻混纺，适合礁石与沙滩之间的短途行走。</p>
+            <div class="item-meta">
+              <span>海边 · 230g</span>
+              <button class="like" aria-pressed="false" aria-label="喜欢 潮汐轻望披风">♡ <span class="count">186</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="hill">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=60" alt="草坡树林间深松绿披风少年蹲坐阅读">
+          <div class="item-body">
+            <h3>坡上风起披风</h3>
+            <p>深松绿双面设计，下摆开衩更大，蹲坐或登上坡顶时始终保有宽松余量。</p>
+            <div class="item-meta">
+              <span>草坡 · 360g</span>
+              <button class="like" aria-pressed="false" aria-label="喜欢 坡上风起披风">♡ <span class="count">243</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=60" alt="城市街巷里少年穿着绿意披风行走">
+          <div class="item-body">
+            <h3>巷口微光披风</h3>
+            <p>雾绿与沙色拼接，领口可立起遮挡风沙，收束腰绳后更适合城市通勤。</p>
+            <div class="item-meta">
+              <span>城市 · 300g</span>
+              <button class="like" aria-pressed="false" aria-label="喜欢 巷口微光披风">♡ <span class="count">157</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="sea">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60" alt="晨光下的海角沙滩与浅绿披风少年">
+          <div class="item-body">
+            <h3>晨雾低语披风</h3>
+            <p>浅草色薄款，清晨海边湿气重时亦可快干，袖口做了防拍打的收口。</p>
+            <div class="item-meta">
+              <span>海边 · 210g</span>
+              <button class="like" aria-pressed="false" aria-label="喜欢 晨雾低语披风">♡ <span class="count">132</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="hill">
+          <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=800&q=60" alt="蜿蜒草坡上少年披着绿意披风远望">
+          <div class="item-body">
+            <h3>远望山脊披风</h3>
+            <p>加长下摆覆盖到小腿，风大时可将前襟扣起，适合长时间站在坡顶拍摄。</p>
+            <div class="item-meta">
+              <span>草坡 · 420g</span>
+              <button class="like" aria-pressed="false" aria-label="喜欢 远望山脊披风">♡ <span class="count">201</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60" alt="夜色城市街景中少年裹着披风回望">
+          <div class="item-body">
+            <h3>夜色归途披风</h3>
+            <p>深绿与炭灰配色，内里加薄绒，适合傍晚降温后继续在街巷中行走。</p>
+            <div class="item-meta">
+              <span>城市 · 380g</span>
+              <button class="like" aria-pressed="false" aria-label="喜欢 夜色归途披风">♡ <span class="count">119</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CRAFT &amp; FABRIC</span>
+        <h2 id="craftTitle">工艺与面料的三处坚持</h2>
+        <p>披风的舒适度来自看不见的地方：肩线、缝线与里层面料的透气性。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>海风剪裁</h3>
+          <p>肩线后移两厘米，抬手不牵动背部；前襟留出活动量，海风灌入时披风自然鼓起而非贴身缠绕，行走与拍摄都更从容。</p>
+        </article>
+        <article class="card">
+          <h3>双面异色</h3>
+          <p>正反两面分别染色，绿意更耐看。翻面后立刻切换气质：苔绿偏静，浅草偏亮，同一件披风能应对不同光线与背景。</p>
+        </article>
+        <article class="card">
+          <h3>快干内衬</h3>
+          <p>内衬选用细密网眼，湿气不易滞留。清晨海边潮气重、午后回程出汗，披风仍能保持干爽，不会带来黏腻感。</p>
+        </article>
+        <article class="card">
+          <h3>可拆立领</h3>
+          <p>立领通过暗扣固定，风大时装上挡住颈侧；天气转晴取下，立刻回到轻便披肩形态，一件衣服多种穿法。</p>
+        </article>
+        <article class="card">
+          <h3>下摆开衩</h3>
+          <p>侧缝开衩长度随系列调整，保证下蹲、攀爬与坐地时不被拉扯。边角做了包边加固，反复使用不易变形。</p>
+        </article>
+        <article class="card">
+          <h3>低负担收纳</h3>
+          <p>附赠同色收纳袋，折叠后可放入随身小包。搭船、换乘或天气转暖时收起来不占空间，随时再展开披上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">JOURNAL</span>
+        <h2 id="journalTitle">海角披风少年出行手记</h2>
+        <p>来自海边与坡地的真实场景记录，附带披风选择建议。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <h3>礁石线清晨：湿风中的快干测试</h3>
+          <p>六点半抵达礁石区，海雾还没散。浅草披风贴着风往外翻，内衬没有明显潮湿感；同行两人把披风扣紧立领，蹲在礁石间等光，活动自如。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026年10月8日</time>
+          <h3>长草坡的午后：披风与草浪的颜色关系</h3>
+          <p>坡上草木偏黄，深松绿披风在画面里更显层次。我们建议在午后背光时使用浅苔绿，逆光下边缘会透出一圈柔和的亮色。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-15">2026年9月15日</time>
+          <h3>城市到海角的换乘：折叠与展开</h3>
+          <p>地铁、城际巴士再到渡口，披风大部分时间待在收纳袋里。到岸边取出后抖两下就恢复形状，褶皱比预期浅很多。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-02">2026年8月2日</time>
+          <h3>傍晚退潮：披风当作坐垫的用法</h3>
+          <p>风停之后把披风铺在干沙上看海，薄厚刚好不闷。起身时抖掉沙粒即可收袋，这算是少年式的不精致却实用的用法。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于海角披风的常见问答</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">披风适合哪些天气？</button>
+          <div class="faq-a">中等风力与温差较大的海边天气最合适。夏季早晚海风偏凉时单穿即可，冬季可在内侧叠穿卫衣或抓绒。雨天建议搭配防水外层，披风本身以透气快干为主。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">高度不同怎么选尺码？</button>
+          <div class="faq-a">披风以身高与肩宽为主要参考，S 至 XL 覆盖常见少年体型。偏瘦或喜欢宽松轮廓可选大一码，下摆开衩设计能容纳更多活动余量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海风中行走容易掉吗？</button>
+          <div class="faq-a">披风采用前襟双向扣合与可拆立领结构，正常行走和拍摄时不会滑落。遇到强阵风，建议扣紧前襟并使用附带的胸扣固定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平时怎么清洗和保养？</button>
+          <div class="faq-a">建议冷水轻柔手洗或装洗衣袋机洗，避免长时间浸泡与漂白。晾晒时平铺或阴干，双面染色面料长时间暴晒容易褪色。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="band">
+        <h2 id="bandTitle">把海角的绿意穿在身上</h2>
+        <p>如果你也在寻找一件能在风里自然展开的披风，欢迎把这份海角绿意分享给同行的伙伴，或在下方收藏你的心仪系列。</p>
+        <div class="share-row">
+          <button class="share-btn" id="shareBtn">分享给同伴</button>
+          <button class="share-btn" id="copyBtn">复制页面链接</button>
+          <button class="share-btn" id="collectBtn" aria-pressed="false">收藏本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="searchTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">QUICK LOOKUP</span>
+        <h2 id="searchTitle">快速查找披风</h2>
+      </div>
+      <label for="searchInput" style="font-size:.9rem;color:var(--muted)">输入系列名或场景关键词，如“草坡”“海边”</label>
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem">
+        <input id="searchInput" type="search" placeholder="搜索披风系列" aria-label="搜索披风系列"
+          style="flex:1 1 240px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;background:#fff;color:var(--ink)">
+        <button class="btn" id="searchBtn" style="background:var(--brand);color:#fff;font-weight:600">查询</button>
+      </div>
+      <p id="searchResult" role="status" style="margin-top:.9rem;font-size:.92rem;color:var(--muted)"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>海角绿意盎然披风少年</h3>
+        <p style="font-size:.9rem;color:#a9c6b7">专注自然风披风设计的品牌，为海角旅拍、草坡漫步与城市通勤提供轻盈耐穿的户外披风。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#series">披风系列</a></li>
+          <li><a href="#craft">工艺面料</a></li>
+          <li><a href="#journal">出行手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与信息</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li>服务时间：每日 9:00–20:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 海角绿意盎然披风少年 保留所有权利</span>
+      <span>自然风披风 · 海角旅拍装备</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  const navToggle = document.getElementById('navToggle');
+  const nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    const open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded','false');
+  }));
+
+  // 场景筛选
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const items = document.querySelectorAll('#itemList .item');
+  filterBtns.forEach(btn => btn.addEventListener('click', function(){
+    filterBtns.forEach(b => b.setAttribute('aria-pressed','false'));
+    this.setAttribute('aria-pressed','true');
+    const f = this.dataset.filter;
+    items.forEach(item => {
+      const show = (f === 'all' || item.dataset.cat === f);
+      item.style.display = show ? '' : 'none';
+    });
+  }));
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(btn => {
+    btn.addEventListener('click', function(){
+      const countEl = this.querySelector('.count');
+      let n = parseInt(countEl.textContent, 10);
+      const pressed = this.getAttribute('aria-pressed') === 'true';
+      this.setAttribute('aria-pressed', String(!pressed));
+      countEl.textContent = pressed ? n - 1 : n + 1;
+      showToast(pressed ? '已取消喜欢' : '已加入喜欢');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', function(){
+      const a = this.nextElementSibling;
+      const open = this.getAttribute('aria-expanded') === 'true';
+      this.setAttribute('aria-expanded', String(!open));
+      a.classList.toggle('open', !open);
+    });
+  });
+
+  // Toast
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+  }
+
+  // 分享 / 复制 / 收藏
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    const text = '海角绿意盎然披风少年，一件能迎风展开的户外披风。';
+    if (navigator.share) {
+      navigator.share({title: '海角绿意盎然披风少年', text: text, url: location.href})
+        .then(() => showToast('已打开系统分享'))
+        .catch(() => showToast('已复制分享文案'));
+    } else {
+      copyText(text + ' ' + location.href);
+      showToast('分享文案已复制');
+    }
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    copyText(location.href);
+    showToast('页面链接已复制');
+  });
+  function copyText(str){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(str).catch(()=>fallbackCopy(str));
+    } else {
+      fallbackCopy(str);
+    }
+  }
+  function fallbackCopy(str){
+    const ta = document.createElement('textarea');
+    ta.value = str; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch(e) {}
+    document.body.removeChild(ta);
+  }
+  const collectBtn = document.getElementById('collectBtn');
+  collectBtn.addEventListener('click', function(){
+    const pressed = this.getAttribute('aria-pressed') === 'true';
+    this.setAttribute('aria-pressed', String(!pressed));
+    this.textContent = pressed ? '收藏本页' : '已收藏';
+    this.style.background = pressed ? '' : '#fff';
+    this.style.color = pressed ? '' : '#1f5a41';
+    showToast(pressed ? '已取消收藏' : '本页已收藏');
+  });
+
+  // 搜索过滤
+  const searchInput = document.getElementById('searchInput');
+  const searchResult = document.getElementById('searchResult');
+  function doSearch(){
+    const kw = searchInput.value.trim();
+    if (!kw) { searchResult.textContent = '请输入系列名或场景关键词。'; return; }
+    let found = 0;
+    items.forEach(item => {
+      const text = item.textContent.toLowerCase();
+      const match = text.includes(kw.toLowerCase());
+      item.style.display = match ? '' : 'none';
+      if (match) found++;
+    });
+    if (found === 0) {
+      items.forEach(item => item.style.display = '');
+      searchResult.textContent = '没有找到与“' + kw + '”匹配的披风，已恢复显示全部系列。';
+    } else {
+      searchResult.textContent = '找到 ' + found + ' 款与“' + kw + '”相关的披风。';
+    }
+    document.getElementById('series').scrollIntoView({behavior:'smooth'});
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if (e.key === 'Enter') doSearch(); });
+
+  // 回到顶部
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "海角绿意盎然披风少年",
+  "description": "专注自然风披风设计的品牌，为海角旅拍、草坡漫步与城市通勤提供轻盈耐穿的户外披风。",
+  "url": "https://example.com/",
+  "slogan": "把海角的绿意穿在身上",
+  "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": {
+      "@type": "Product",
+      "name": "海角绿意盎然披风少年 披风系列",
+      "category": "户外披风",
+      "description": "轻量双面异色披风，快干内衬，可拆立领，适合海边、草坡与城市出行场景。"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角绿意盎然披风少年",
+  "inLanguage": "zh-CN",
+  "url": "https://example.com/",
+  "dateModified": "2026-12-03"
+}
+</script>
+</body>
+</html>
